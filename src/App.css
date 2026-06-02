@@ -1,0 +1,75 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #B5BAFF;
+  margin: 0;
+  padding: 20px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+h1 {
+  text-align: center;
+}
+
+input,
+select,filter{
+  padding: 10px;
+  margin: 10px;
+  width: 250px;
+  background-color: #C7EABB;
+  border-radius: 15px;
+  border: 2px solid #7D7D7D;
+}
+
+/* input,select,filter :hover {
+  color: #9c9e16;
+  transition: 0.1s;
+ 
+} */
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.card {
+  background: #C4E2F5;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.card img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+}
+
+.card h2 {
+  font-size: 1.2em;
+  margin: 10px 0;
+}
+
+.card p {
+  font-size: 0.9em;
+  margin: 5px 0;
+}
+
+.card button {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.card button:hover {
+  background: #0056b3;
+}
+
